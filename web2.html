@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Toko Online Saya</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+header{
+    background:#111;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+nav{
+    background:#222;
+    text-align:center;
+    padding:10px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:orange;
+}
+
+.hero{
+    background:linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url('https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da');
+    background-size:cover;
+    background-position:center;
+    height:350px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:40px;
+}
+
+.container{
+    width:90%;
+    margin:40px auto;
+}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    border-radius:10px;
+    box-shadow:0 5px 10px rgba(0,0,0,0.1);
+    overflow:hidden;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:15px;
+}
+
+.card-content h3{
+    margin-bottom:10px;
+}
+
+.price{
+    color:green;
+    font-weight:bold;
+    margin-bottom:10px;
+}
+
+button{
+    background:orange;
+    border:none;
+    padding:10px;
+    width:100%;
+    color:white;
+    font-weight:bold;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:darkorange;
+}
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:30px;
+}
+
+@media(max-width:768px){
+    .hero h1{
+        font-size:28px;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>TOKO ONLINE SAYA</h1>
+    <p>Belanja Mudah & Cepat</p>
+</header>
+
+<nav>
+    <a href="#">Beranda</a>
+    <a href="#produk">Produk</a>
+    <a href="#">Tentang</a>
+    <a href="#">Kontak</a>
+</nav>
+
+<section class="hero">
+    <div>
+        <h1>Promo Spesial Hari Ini!</h1>
+        <p>Dapatkan produk terbaik dengan harga terbaik</p>
+    </div>
+</section>
+
+<div class="container" id="produk">
+    <h2 style="text-align:center; margin-bottom:20px;">Produk Kami</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30" alt="Jam Tangan">
+            <div class="card-content">
+                <h3>Jam Tangan Pria</h3>
+                <p class="price">Rp 250.000</p>
+                <button>Beli Sekarang</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1512499617640-c2f999098c01" alt="Sepatu">
+            <div class="card-content">
+                <h3>Sepatu Sneakers</h3>
+                <p class="price">Rp 350.000</p>
+                <button>Beli Sekarang</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9" alt="Smartphone">
+            <div class="card-content">
+                <h3>Smartphone Android</h3>
+                <p class="price">Rp 2.500.000</p>
+                <button>Beli Sekarang</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853" alt="Laptop">
+            <div class="card-content">
+                <h3>Laptop Gaming</h3>
+                <p class="price">Rp 8.500.000</p>
+                <button>Beli Sekarang</button>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 Toko Online Saya | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
